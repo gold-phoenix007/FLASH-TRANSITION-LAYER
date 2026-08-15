@@ -1,5 +1,4 @@
 # SPIFTL - Embedded, Static Wear-Leveling FTL Library
-(c) 2024 Earle F. Philhower, III <earlephilhower@yahoo.com>
 
 This library implements a static wear-leveling FTL algorithm suitable for
 use on embedded systems with SPI flash.  Using static wear leveling should
@@ -22,5 +21,3 @@ An implementation for the Arduino-Pico RP2040 core as well as a NBD
 (Network Block Device) plugin is included.  Porting to other architectures
 should only require developing a small FlashInterface subclass.
 
-This software is provided on an AS-IS basis and no comes with no warranties.
-See LICENSE.md for the full GNU LESSER GENERAL PUBLIC LICENSE.
